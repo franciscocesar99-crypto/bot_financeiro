@@ -12,13 +12,6 @@ from datetime import datetime
 
 TOKEN = os.getenv("TOKEN")
 google_creds_json = os.getenv("GOOGLE_CREDENTIALS")
-
-if not TOKEN:
-    raise ValueError("TOKEN não encontrada nas variáveis do Railway")
-
-if not google_creds_json:
-    raise ValueError("GOOGLE_CREDENTIALS não encontrada nas variáveis do Railway")
-
 google_creds_dict = json.loads(google_creds_json)
 
 # ==============================
